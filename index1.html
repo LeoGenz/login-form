@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | AMU</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="overlay">
+                <div class="top-nav">
+                    <div class="logo">LT</div>
+                    <a href="#home.html" class="back-link">Back to website &rarr;</a>
+                </div>
+                <div class="hero-text">
+                    <h1>Capturing Moments, Creating Memories</h1>
+                    <div class="slider-dots">
+                        <span></span>
+                        <span></span>
+                        <span class="active"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="form-container">
+                <h2>Create an account</h2>
+                <p class="subtitle">Already have an account? <a href="index2.html">Log in</a></p>
+
+                <form>
+                    <div class="input-group-row">
+                        <input type="text" placeholder="First Name" class="active-input">
+                        <input type="text" placeholder="Last name">
+                    </div>
+                    
+                    <input type="email" placeholder="Email">
+                    
+                    <div class="password-wrapper">
+                        <input type="password" placeholder="Enter your password">
+                        <i class="far fa-eye"></i>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" check>
+                        <label for="terms"> I agree to the <a href="#">Terms & Conditions</a></label>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Create account</button>
+                </form>
+
+                <div class="divider">
+                    <span>Or register with</span>
+                </div>
+
+                <div class="social-login">
+                    <button class="social-btn">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google">
+                        Google
+                    </button>
+                    <button class="social-btn">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple" class="apple-icon">
+                        Apple
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    const loginBtn = document.querySelector('.back-link');
+    loginBtn.addEventListener('click', (e) => {
+        e.preventDefault(); // Prevents the page from refreshing
+        // You could add a "Loading..." animation here
+        window.location.href = "index.html";
+    });
+</script>
+</body>
+</html>
